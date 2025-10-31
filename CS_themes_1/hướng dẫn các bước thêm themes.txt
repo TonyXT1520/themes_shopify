@@ -1,0 +1,5 @@
+Bước 1: Import sản phẩm
+Bước 2: Import media vào content -> file của spf
+Bước 3: Import themes 
+Bước 4: Kiểm tra lại themes đã nhận media chưa -> nếu chưa thì cập nhật lại giao diện giống mẫu
+Bước 5: Kiểm tra sản phẩm đã setup đúng theme template 
